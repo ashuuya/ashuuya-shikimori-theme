@@ -18198,61 +18198,61 @@ body:after {
 
 @media screen and (min-width: 1px) {
   html:root {
-    /* Material 3 Expressive: тёмная схема SchemeExpressive (seed #6750A4). */
+    /* Material 3 Expressive: тёмная палитра Caelestia (dynamic, variant tonalspot). */
     color-scheme: dark;
 
     --md-ref-typeface-plain: var(--ash-font), "Roboto Flex", Roboto, "Noto Sans", system-ui, sans-serif;
     --md-ref-typeface-brand: var(--md-ref-typeface-plain);
 
-    --md-sys-color-primary: #79d7c0;
-    --md-sys-color-on-primary: #00382e;
-    --md-sys-color-primary-container: #005143;
-    --md-sys-color-on-primary-container: #95f4dc;
-    --md-sys-color-secondary: #e8b9d4;
-    --md-sys-color-on-secondary: #46263b;
-    --md-sys-color-secondary-container: #5f3c52;
-    --md-sys-color-on-secondary-container: #ffd8ed;
-    --md-sys-color-tertiary: #e0b9ee;
-    --md-sys-color-on-tertiary: #41244f;
-    --md-sys-color-tertiary-container: #593b67;
-    --md-sys-color-on-tertiary-container: #f7d8ff;
-    --md-sys-color-error: #ffb4ab;
-    --md-sys-color-on-error: #690005;
-    --md-sys-color-error-container: #93000a;
-    --md-sys-color-on-error-container: #ffdad6;
-    --md-sys-color-background: #161219;
-    --md-sys-color-on-background: #eadfea;
-    --md-sys-color-surface: #161219;
-    --md-sys-color-on-surface: #eadfea;
-    --md-sys-color-surface-variant: #4d4351;
-    --md-sys-color-on-surface-variant: #cfc2d3;
-    --md-sys-color-surface-dim: #161219;
-    --md-sys-color-surface-bright: #3d373f;
-    --md-sys-color-surface-container-lowest: #110d14;
-    --md-sys-color-surface-container-low: #1f1a21;
-    --md-sys-color-surface-container: #231e25;
-    --md-sys-color-surface-container-high: #2d2830;
-    --md-sys-color-surface-container-highest: #38333b;
-    --md-sys-color-outline: #988d9d;
-    --md-sys-color-outline-variant: #4d4351;
-    --md-sys-color-inverse-surface: #eadfea;
-    --md-sys-color-inverse-on-surface: #342e37;
-    --md-sys-color-inverse-primary: #006b5a;
-    --md-sys-color-surface-tint: #79d7c0;
+    --md-sys-color-primary: #b5c7ed;
+    --md-sys-color-on-primary: #2f4060;
+    --md-sys-color-primary-container: #415373;
+    --md-sys-color-on-primary-container: #d8e3ff;
+    --md-sys-color-secondary: #bec6dc;
+    --md-sys-color-on-secondary: #384052;
+    --md-sys-color-secondary-container: #333c4d;
+    --md-sys-color-on-secondary-container: #b7bfd5;
+    --md-sys-color-tertiary: #ecdcff;
+    --md-sys-color-on-tertiary: #5a4a73;
+    --md-sys-color-tertiary-container: #e0ccfd;
+    --md-sys-color-on-tertiary-container: #51426a;
+    --md-sys-color-error: #fa746f;
+    --md-sys-color-on-error: #490006;
+    --md-sys-color-error-container: #871f21;
+    --md-sys-color-on-error-container: #ff9993;
+    --md-sys-color-background: #020305;
+    --md-sys-color-on-background: #e3e5ef;
+    --md-sys-color-surface: #020305;
+    --md-sys-color-on-surface: #e3e5ef;
+    --md-sys-color-surface-variant: #090b0f;
+    --md-sys-color-on-surface-variant: #a8abb5;
+    --md-sys-color-surface-dim: #020305;
+    --md-sys-color-surface-bright: #0b0d11;
+    --md-sys-color-surface-container-lowest: #000000;
+    --md-sys-color-surface-container-low: #030407;
+    --md-sys-color-surface-container: #05070a;
+    --md-sys-color-surface-container-high: #07090d;
+    --md-sys-color-surface-container-highest: #090b0f;
+    --md-sys-color-outline: #72757e;
+    --md-sys-color-outline-variant: #454850;
+    --md-sys-color-inverse-surface: #faf9fe;
+    --md-sys-color-inverse-on-surface: #545559;
+    --md-sys-color-inverse-primary: #4e5f81;
+    --md-sys-color-surface-tint: #222835;
     --md-sys-color-shadow: #000000;
     --md-sys-color-scrim: #000000;
-    --md-sys-color-primary-fixed: #95f4dc;
-    --md-sys-color-primary-fixed-dim: #79d7c0;
-    --md-sys-color-on-primary-fixed: #00201a;
-    --md-sys-color-on-primary-fixed-variant: #005143;
-    --md-sys-color-secondary-fixed: #ffd8ed;
-    --md-sys-color-secondary-fixed-dim: #e8b9d4;
-    --md-sys-color-on-secondary-fixed: #2e1125;
-    --md-sys-color-on-secondary-fixed-variant: #5f3c52;
-    --md-sys-color-tertiary-fixed: #f7d8ff;
-    --md-sys-color-tertiary-fixed-dim: #e0b9ee;
-    --md-sys-color-on-tertiary-fixed: #2b0e39;
-    --md-sys-color-on-tertiary-fixed-variant: #593b67;
+    --md-sys-color-primary-fixed: #c6d7ff;
+    --md-sys-color-primary-fixed-dim: #b8caf0;
+    --md-sys-color-on-primary-fixed: #263857;
+    --md-sys-color-on-primary-fixed-variant: #435475;
+    --md-sys-color-secondary-fixed: #dae2f9;
+    --md-sys-color-secondary-fixed-dim: #ccd4ea;
+    --md-sys-color-on-secondary-fixed: #373f51;
+    --md-sys-color-on-secondary-fixed-variant: #535c6e;
+    --md-sys-color-tertiary-fixed: #e0ccfd;
+    --md-sys-color-tertiary-fixed-dim: #d1beee;
+    --md-sys-color-on-tertiary-fixed: #3d2f56;
+    --md-sys-color-on-tertiary-fixed-variant: #5a4b74;
 
     --md-sys-shape-corner-none: 0px;
     --md-sys-shape-corner-extra-small: 4px;
@@ -18288,31 +18288,31 @@ body:after {
     --md-sys-elevation-level4: 0 6px 10px 4px rgba(0, 0, 0, 0.15), 0 2px 3px rgba(0, 0, 0, 0.3);
 
     /* Старые переменные темы — RGB-тройки, привязанные к ролям M3 Expressive. */
-    --white-color: 234, 223, 234;
-    --light-color: 207, 194, 211;
-    --dark-color: 152, 141, 157;
-    --bright-color: 121, 215, 192;
-    --dull-color: 152, 141, 157;
-    --input-color: 152, 141, 157;
-    --hover-bottoms-1: 45, 40, 48;
-    --buttoms-color: 0, 81, 67;
-    --hover-buttoms-2: 121, 215, 192;
-    --very-high-rating: 149, 244, 220;
-    --high-rating: 121, 215, 192;
-    --average-rating: 79, 163, 146;
-    --small-rating: 44, 107, 95;
-    --time-filled: 121, 215, 192;
-    --time-empty: 56, 51, 59;
-    --anime-inprocess: 121, 215, 192;
-    --anime-complete: 79, 163, 146;
-    --manga-inprocess: 232, 185, 212;
-    --manga-complete: 185, 124, 165;
-    --hover-color: 121, 215, 192;
-    --shadows-color: 77, 67, 81;
-    --block-color: 56, 51, 59;
-    --menu-back: 35, 30, 37;
-    --nick-cover: 56, 51, 59;
-    --popup-color: 45, 40, 48;
+    --white-color: 227, 229, 239;
+    --light-color: 168, 171, 181;
+    --dark-color: 114, 117, 126;
+    --bright-color: 181, 199, 237;
+    --dull-color: 114, 117, 126;
+    --input-color: 114, 117, 126;
+    --hover-bottoms-1: 7, 9, 13;
+    --buttoms-color: 65, 83, 115;
+    --hover-buttoms-2: 181, 199, 237;
+    --very-high-rating: 184, 202, 240;
+    --high-rating: 181, 199, 237;
+    --average-rating: 65, 83, 115;
+    --small-rating: 51, 60, 77;
+    --time-filled: 181, 199, 237;
+    --time-empty: 9, 11, 15;
+    --anime-inprocess: 181, 199, 237;
+    --anime-complete: 167, 185, 223;
+    --manga-inprocess: 190, 198, 220;
+    --manga-complete: 176, 185, 206;
+    --hover-color: 181, 199, 237;
+    --shadows-color: 69, 72, 80;
+    --block-color: 9, 11, 15;
+    --menu-back: 3, 4, 7;
+    --nick-cover: 7, 9, 13;
+    --popup-color: 7, 9, 13;
     --hundred: 1;
   }
 }
@@ -19618,7 +19618,7 @@ body {
 }
 
 body:after {
-  background-color: rgba(22, 18, 25, 0.82) !important;
+  background-color: rgba(2, 3, 5, 0.82) !important;
 }
 
 ::selection {
@@ -19723,8 +19723,8 @@ header.head h2 a.back:before {
 
 .l-top_menu-v2,
 .l-top_menu {
-  background: rgba(31, 26, 33, 0.88) !important;
-  border-bottom: 1px solid rgba(77, 67, 81, 0.65) !important;
+  background: rgba(5, 7, 10, 0.88) !important;
+  border-bottom: 1px solid rgba(69, 72, 80, 0.65) !important;
   box-shadow: var(--md-sys-elevation-level1) !important;
   -webkit-backdrop-filter: blur(18px) saturate(1.2);
   backdrop-filter: blur(18px) saturate(1.2);
@@ -19744,15 +19744,15 @@ header.head h2 a.back:before {
 .l-top_menu-v2 .menu-dropdown > span:hover,
 .l-top_menu-v2 .menu-dropdown > span:focus,
 .l-top_menu-v2 .menu-dropdown.active > span {
-  background-color: rgba(121, 215, 192, 0.14) !important;
+  background-color: rgba(181, 199, 237, 0.14) !important;
   color: var(--md-sys-color-primary) !important;
 }
 
 .l-top_menu-v2 .submenu,
 .l-top_menu-v2 .menu-dropdown .submenu,
 body.p-achievements.p-profiles .l-top_menu-v2 .submenu {
-  background: rgba(35, 30, 37, 0.97) !important;
-  border: 1px solid rgba(77, 67, 81, 0.65) !important;
+  background: rgba(7, 9, 13, 0.97) !important;
+  border: 1px solid rgba(69, 72, 80, 0.65) !important;
   border-radius: 0 0 var(--md-sys-shape-corner-extra-large) var(--md-sys-shape-corner-extra-large) !important;
   box-shadow: var(--md-sys-elevation-level3) !important;
   -webkit-backdrop-filter: blur(18px);
@@ -19802,7 +19802,7 @@ body.p-achievements.p-profiles .l-top_menu-v2 .submenu > a.active {
 
 .l-top_menu-v2 .global-search .search-results::before,
 .l-top_menu-v2 .global-search .search-results::after {
-  background: linear-gradient(0deg, rgba(45, 40, 48, 0) 0%, rgba(45, 40, 48, 0.95) 100%) !important;
+  background: linear-gradient(0deg, rgba(7, 9, 13, 0) 0%, rgba(7, 9, 13, 0.95) 100%) !important;
 }
 
 .b-hot_topics-v2 {
@@ -19821,9 +19821,9 @@ body.p-achievements.p-profiles .l-top_menu-v2 .submenu > a.active {
 
 .l-page,
 body#profiles_show .l-page {
-  background-color: rgba(31, 26, 33, 0.92) !important;
+  background-color: rgba(5, 7, 10, 0.92) !important;
   border-radius: var(--md-sys-shape-corner-extra-large) !important;
-  box-shadow: 0 0 0 1px rgba(77, 67, 81, 0.55), var(--md-sys-elevation-level2) !important;
+  box-shadow: 0 0 0 1px rgba(69, 72, 80, 0.55), var(--md-sys-elevation-level2) !important;
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
 }
@@ -19864,7 +19864,7 @@ a.stop.b-button,
 .b-options-floated .action {
   background-color: var(--md-sys-color-surface-container-high) !important;
   color: var(--md-sys-color-on-surface) !important;
-  border: 1px solid rgba(77, 67, 81, 0.5) !important;
+  border: 1px solid rgba(69, 72, 80, 0.5) !important;
   border-radius: var(--md-sys-shape-corner-full) !important;
   padding: 9px 18px !important;
   font-family: var(--ash-font) !important;
@@ -19973,7 +19973,7 @@ input[type="submit"][disabled],
 .btn-rip-delete {
   background: var(--md-sys-color-error-container) !important;
   color: var(--md-sys-color-on-error-container) !important;
-  border: 1px solid rgba(255, 180, 171, 0.35) !important;
+  border: 1px solid rgba(250, 116, 111, 0.35) !important;
   border-radius: var(--md-sys-shape-corner-full) !important;
   padding: 9px 18px !important;
   box-shadow: none !important;
@@ -20066,7 +20066,7 @@ input[type="radio"] {
 
 .b-shiki_editor {
   background-color: var(--md-sys-color-surface-container-low) !important;
-  border: 1px solid rgba(77, 67, 81, 0.55) !important;
+  border: 1px solid rgba(69, 72, 80, 0.55) !important;
   border-radius: var(--md-sys-shape-corner-extra-large) !important;
   box-shadow: none !important;
 }
@@ -20086,7 +20086,7 @@ input[type="radio"] {
 
 .b-poll {
   background-color: var(--md-sys-color-surface-container-low) !important;
-  border: 1px solid rgba(77, 67, 81, 0.55) !important;
+  border: 1px solid rgba(69, 72, 80, 0.55) !important;
   border-radius: var(--md-sys-shape-corner-large-increased) !important;
   padding: 14px 18px !important;
 }
@@ -20114,12 +20114,12 @@ input[type="radio"] {
 
 .b-table td {
   padding: 12px 16px !important;
-  border-color: rgba(77, 67, 81, 0.45) !important;
+  border-color: rgba(69, 72, 80, 0.45) !important;
   color: var(--md-sys-color-on-surface) !important;
 }
 
 .b-table tr.border {
-  border-color: rgba(77, 67, 81, 0.45) !important;
+  border-color: rgba(69, 72, 80, 0.45) !important;
 }
 
 .b-block_list li {
@@ -20163,7 +20163,7 @@ tr.user_rate td {
   padding-top: calc(16px * var(--ash-density, 1)) !important;
   padding-bottom: calc(16px * var(--ash-density, 1)) !important;
   color: var(--md-sys-color-on-surface) !important;
-  border-color: rgba(77, 67, 81, 0.35) !important;
+  border-color: rgba(69, 72, 80, 0.35) !important;
 }
 
 tr.user_rate.selectable.editable:after {
@@ -20179,7 +20179,7 @@ tr.user_rate.selectable.editable:after {
 
 tr.user_rate.selectable.editable:hover:after {
   transform: translateY(-50%) !important;
-  background: rgba(121, 215, 192, 0.1) !important;
+  background: rgba(181, 199, 237, 0.1) !important;
   border-radius: var(--md-sys-shape-corner-large) !important;
   box-shadow: none !important;
 }
@@ -20188,7 +20188,7 @@ tr.user_rate.selectable.editable:hover:after {
 .p-userlist_comparer .comparer table .selectable:hover {
   color: var(--md-sys-color-on-surface) !important;
   transform: none !important;
-  background: rgba(121, 215, 192, 0.08) !important;
+  background: rgba(181, 199, 237, 0.08) !important;
 }
 
 .p-user_rates-index .stat-categories .category {
@@ -20247,13 +20247,13 @@ tr.user_rate.selectable.editable:hover:after {
 
 .p-userlist_comparer .comparer table .exact-same,
 .p-userlist_comparer .legend .exact-same {
-  background-color: rgba(121, 215, 192, 0.22) !important;
+  background-color: rgba(181, 199, 237, 0.22) !important;
   border-radius: var(--md-sys-shape-corner-small) !important;
 }
 
 .p-userlist_comparer .comparer table .almost-same,
 .p-userlist_comparer .legend .almost-same {
-  background-color: rgba(224, 185, 238, 0.2) !important;
+  background-color: rgba(236, 220, 255, 0.2) !important;
   border-radius: var(--md-sys-shape-corner-small) !important;
 }
 
@@ -20267,7 +20267,7 @@ tr.user_rate.selectable.editable:hover:after {
 
 .b-catalog_entry {
   background-color: var(--md-sys-color-surface-container-low) !important;
-  border: 1px solid rgba(77, 67, 81, 0.45) !important;
+  border: 1px solid rgba(69, 72, 80, 0.45) !important;
   border-radius: var(--md-sys-shape-corner-large-increased) !important;
   padding: 8px !important;
   box-shadow: none !important;
@@ -20306,47 +20306,47 @@ tr.user_rate.selectable.editable:hover:after {
 }
 
 .b-catalog_entry.completed {
-  background-color: #133d37 !important;
+  background-color: var(--md-sys-color-primary-container) !important;
 }
 
 .b-catalog_entry.watching {
-  background-color: #004a3e !important;
+  background-color: var(--md-sys-color-secondary-container) !important;
 }
 
 .b-catalog_entry.planned {
-  background-color: #4a3042 !important;
+  background-color: var(--md-sys-color-tertiary-container) !important;
 }
 
 .b-catalog_entry.on_hold {
-  background-color: #4b3159 !important;
+  background-color: var(--md-sys-color-surface-container-highest) !important;
 }
 
 .b-catalog_entry.dropped {
-  background-color: #6b1f25 !important;
+  background-color: var(--md-sys-color-error-container) !important;
 }
 
 .b-catalog_entry.rewatching {
-  background-color: #2f4a4d !important;
+  background-color: var(--md-sys-color-primary) !important;
 }
 
 .b-catalog_entry.completed .cover .misc span,
 .b-catalog_entry.completed .cover .title span {
-  color: var(--md-sys-color-primary-fixed) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
 }
 
 .b-catalog_entry.watching .cover .misc span,
 .b-catalog_entry.watching .cover .title span {
-  color: var(--md-sys-color-on-primary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
 }
 
 .b-catalog_entry.planned .cover .misc span,
 .b-catalog_entry.planned .cover .title span {
-  color: var(--md-sys-color-on-secondary-container) !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
 }
 
 .b-catalog_entry.on_hold .cover .misc span,
 .b-catalog_entry.on_hold .cover .title span {
-  color: var(--md-sys-color-on-tertiary-container) !important;
+  color: var(--md-sys-color-on-surface) !important;
 }
 
 .b-catalog_entry.dropped .cover .misc span,
@@ -20356,12 +20356,12 @@ tr.user_rate.selectable.editable:hover:after {
 
 .b-catalog_entry.rewatching .cover .misc span,
 .b-catalog_entry.rewatching .cover .title span {
-  color: var(--md-sys-color-primary-fixed-dim) !important;
+  color: var(--md-sys-color-on-primary) !important;
 }
 
 .b-catalog_entry.planned .image-decor::after {
-  background-color: var(--md-sys-color-secondary-container) !important;
-  color: var(--md-sys-color-on-secondary-container) !important;
+  background-color: var(--md-sys-color-tertiary-container) !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
   border-radius: var(--md-sys-shape-corner-full) !important;
 }
 
@@ -20384,14 +20384,14 @@ tr.user_rate.selectable.editable:hover:after {
 }
 
 .b-catalog_entry.on_hold .image-decor::after {
-  background-color: var(--md-sys-color-tertiary) !important;
-  color: var(--md-sys-color-on-tertiary) !important;
+  background-color: var(--md-sys-color-surface-container-highest) !important;
+  color: var(--md-sys-color-on-surface) !important;
   border-radius: var(--md-sys-shape-corner-full) !important;
 }
 
 .b-catalog_entry.rewatching .image-decor::after {
-  background-color: var(--md-sys-color-secondary) !important;
-  color: var(--md-sys-color-on-secondary) !important;
+  background-color: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
   border-radius: var(--md-sys-shape-corner-full) !important;
 }
 
@@ -20406,7 +20406,7 @@ tr.user_rate.selectable.editable:hover:after {
   font-family: var(--ash-font) !important;
   font-size: 0.8125rem !important;
   font-weight: 500 !important;
-  border: 1px solid rgba(77, 67, 81, 0.45) !important;
+  border: 1px solid rgba(69, 72, 80, 0.45) !important;
   box-shadow: none !important;
   transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
     color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard) !important;
@@ -20414,37 +20414,37 @@ tr.user_rate.selectable.editable:hover:after {
 
 .b-add_to_list.completed .trigger,
 .b-add_to_list.completed .option {
-  background: #133d37 !important;
+  background: var(--md-sys-color-primary-container) !important;
   color: var(--md-sys-color-primary-fixed) !important;
 }
 
 .b-add_to_list.watching .trigger,
 .b-add_to_list.watching .option {
-  background: #004a3e !important;
+  background: var(--md-sys-color-secondary-container) !important;
   color: var(--md-sys-color-on-primary-container) !important;
 }
 
 .b-add_to_list.planned .trigger,
 .b-add_to_list.planned .option {
-  background: #4a3042 !important;
+  background: var(--md-sys-color-tertiary-container) !important;
   color: var(--md-sys-color-on-secondary-container) !important;
 }
 
 .b-add_to_list.on_hold .trigger,
 .b-add_to_list.on_hold .option {
-  background: #4b3159 !important;
+  background: var(--md-sys-color-surface-container-highest) !important;
   color: var(--md-sys-color-on-tertiary-container) !important;
 }
 
 .b-add_to_list.dropped .trigger,
 .b-add_to_list.dropped .option {
-  background: #6b1f25 !important;
+  background: var(--md-sys-color-error-container) !important;
   color: var(--md-sys-color-on-error-container) !important;
 }
 
 .b-add_to_list.rewatching .trigger,
 .b-add_to_list.rewatching .option {
-  background: #2f4a4d !important;
+  background: var(--md-sys-color-primary) !important;
   color: var(--md-sys-color-primary-fixed-dim) !important;
 }
 
@@ -20564,7 +20564,7 @@ tr.user_rate.selectable.editable:hover:after {
 .b-topic,
 .b-message {
   background-color: var(--md-sys-color-surface-container-low) !important;
-  border: 1px solid rgba(77, 67, 81, 0.5) !important;
+  border: 1px solid rgba(69, 72, 80, 0.5) !important;
   border-radius: var(--md-sys-shape-corner-large-increased) !important;
   margin: 10px 0 !important;
   padding: 14px 18px !important;
@@ -20572,11 +20572,11 @@ tr.user_rate.selectable.editable:hover:after {
 }
 
 .b-comment:hover {
-  border-color: rgba(121, 215, 192, 0.35) !important;
+  border-color: rgba(181, 199, 237, 0.35) !important;
 }
 
 .b-db_entry-note {
-  border-bottom: 1px solid rgba(77, 67, 81, 0.55) !important;
+  border-bottom: 1px solid rgba(69, 72, 80, 0.55) !important;
   padding-top: 10px !important;
   padding-bottom: 10px !important;
 }
@@ -20696,7 +20696,7 @@ tr.user_rate.selectable.editable:hover:after {
 
 .p-profiles .profile-head .c-brief .avatar img {
   border-radius: 50% !important;
-  box-shadow: 0 0 0 4px rgba(121, 215, 192, 0.28), var(--md-sys-elevation-level3) !important;
+  box-shadow: 0 0 0 4px rgba(181, 199, 237, 0.28), var(--md-sys-elevation-level3) !important;
 }
 
 .profile-actions .mail,
@@ -20751,7 +20751,7 @@ tr.user_rate.selectable.editable:hover:after {
 .b-stats_bar.manga .stat_name[data-type="completed"] {
   background: var(--md-sys-color-primary) !important;
   color: var(--md-sys-color-on-primary) !important;
-  border: 3px solid rgba(149, 244, 220, 0.28) !important;
+  border: 3px solid rgba(181, 199, 237, 0.28) !important;
   border-radius: 50% !important;
   box-shadow: 0 2px 6px 3px rgba(0, 0, 0, 0.2) !important;
 }
@@ -20769,7 +20769,7 @@ tr.user_rate.selectable.editable:hover:after {
 .b-stats_bar.manga .stat_name[data-type="watching,rewatching"] {
   background: var(--md-sys-color-secondary-container) !important;
   color: var(--md-sys-color-on-secondary-container) !important;
-  border: 3px solid rgba(232, 185, 212, 0.25) !important;
+  border: 3px solid rgba(190, 198, 220, 0.25) !important;
   border-radius: 12px !important;
   box-shadow: 0 2px 6px 3px rgba(0, 0, 0, 0.2) !important;
 }
@@ -20787,7 +20787,7 @@ tr.user_rate.selectable.editable:hover:after {
 .b-stats_bar.manga .stat_name[data-type="planned"] {
   background: var(--md-sys-color-tertiary-container) !important;
   color: var(--md-sys-color-on-tertiary-container) !important;
-  border: 3px solid rgba(224, 185, 238, 0.25) !important;
+  border: 3px solid rgba(236, 220, 255, 0.25) !important;
   border-radius: 17px !important;
   box-shadow: 0 2px 6px 3px rgba(0, 0, 0, 0.2) !important;
 }
@@ -20805,7 +20805,7 @@ tr.user_rate.selectable.editable:hover:after {
 .b-stats_bar.manga .stat_name[data-type="on_hold"] {
   background: var(--md-sys-color-surface-container-highest) !important;
   color: var(--md-sys-color-on-surface) !important;
-  border: 3px solid rgba(207, 194, 211, 0.25) !important;
+  border: 3px solid rgba(168, 171, 181, 0.25) !important;
   border-radius: 17px !important;
   box-shadow: 0 2px 6px 3px rgba(0, 0, 0, 0.2) !important;
 }
@@ -20823,7 +20823,7 @@ tr.user_rate.selectable.editable:hover:after {
 .b-stats_bar.manga .stat_name[data-type="dropped"] {
   background: var(--md-sys-color-error-container) !important;
   color: var(--md-sys-color-on-error-container) !important;
-  border: 3px solid rgba(255, 180, 171, 0.3) !important;
+  border: 3px solid rgba(250, 116, 111, 0.3) !important;
   border-radius: 50% !important;
   box-shadow: 0 2px 6px 3px rgba(0, 0, 0, 0.2) !important;
 }
@@ -20871,7 +20871,7 @@ tr.user_rate.selectable.editable:hover:after {
 }
 
 .qa-panel:hover {
-  background-color: rgba(35, 30, 37, 0.88) !important;
+  background-color: rgba(7, 9, 13, 0.88) !important;
   border-radius: var(--md-sys-shape-corner-extra-large-increased) !important;
   box-shadow: var(--md-sys-elevation-level3) !important;
   -webkit-backdrop-filter: blur(16px);
@@ -20922,7 +20922,7 @@ tr.user_rate.selectable.editable:hover:after {
 .id-01__button.active,
 .id-0__button.active {
   background: var(--md-sys-color-primary) !important;
-  box-shadow: 0 0 0 4px rgba(121, 215, 192, 0.25) !important;
+  box-shadow: 0 0 0 4px rgba(181, 199, 237, 0.25) !important;
 }
 
 .p-profiles .cc-favourites .c-column {
@@ -20931,7 +20931,7 @@ tr.user_rate.selectable.editable:hover:after {
 
 .p-profiles .cc-favourites .cover .image-decor::before {
   border-radius: var(--md-sys-shape-corner-small) !important;
-  background: rgba(35, 30, 37, 0.85) !important;
+  background: rgba(7, 9, 13, 0.85) !important;
   color: var(--md-sys-color-on-surface) !important;
   text-shadow: none !important;
   backdrop-filter: blur(8px);
@@ -20971,7 +20971,7 @@ form.rip_toggle_form label:has(input:checked) {
 .block-rip-account-type,
 .sync-time-status {
   background: var(--md-sys-color-surface-container-low) !important;
-  border: 1px solid rgba(77, 67, 81, 0.55) !important;
+  border: 1px solid rgba(69, 72, 80, 0.55) !important;
   border-radius: var(--md-sys-shape-corner-extra-large) !important;
   box-shadow: none !important;
   color: var(--md-sys-color-on-surface-variant) !important;
@@ -20985,7 +20985,7 @@ form.rip_toggle_form label:has(input:checked) {
 
 .block-rip-title {
   color: var(--md-sys-color-on-surface) !important;
-  border-bottom: 1px solid rgba(77, 67, 81, 0.55) !important;
+  border-bottom: 1px solid rgba(69, 72, 80, 0.55) !important;
   padding-bottom: 8px !important;
 }
 
@@ -21104,7 +21104,7 @@ form.rip_toggle_form label:has(input:checked) {
 .b-consensus,
 .b-useful_form {
   background-color: var(--md-sys-color-surface-container-low) !important;
-  border: 1px solid rgba(77, 67, 81, 0.55) !important;
+  border: 1px solid rgba(69, 72, 80, 0.55) !important;
   border-radius: var(--md-sys-shape-corner-large-increased) !important;
 }
 

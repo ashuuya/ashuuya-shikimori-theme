@@ -59,27 +59,36 @@ html:root {
 
 ### Палитра Material 3 Expressive
 
-По умолчанию включена тёмная схема M3 Expressive. Цветовые роли можно заменить своими — добавьте нужные переменные в тот же блок `html:root` после `@import`:
+По умолчанию включена тёмная палитра Caelestia. Цветовые роли можно заменить своими — добавьте нужные переменные в тот же блок `html:root` после `@import`:
 
 ```css
 html:root {
-  --md-sys-color-primary: #79d7c0;
-  --md-sys-color-on-primary: #00382e;
-  --md-sys-color-primary-container: #005143;
-  --md-sys-color-on-primary-container: #95f4dc;
-  --md-sys-color-secondary-container: #5f3c52;
-  --md-sys-color-on-secondary-container: #ffd8ed;
-  --md-sys-color-tertiary-container: #593b67;
-  --md-sys-color-on-tertiary-container: #f7d8ff;
-  --md-sys-color-surface: #161219;
-  --md-sys-color-surface-container-low: #1f1a21;
-  --md-sys-color-surface-container: #231e25;
-  --md-sys-color-surface-container-high: #2d2830;
-  --md-sys-color-surface-container-highest: #38333b;
-  --md-sys-color-on-surface: #eadfea;
-  --md-sys-color-on-surface-variant: #cfc2d3;
-  --md-sys-color-outline: #988d9d;
-  --md-sys-color-outline-variant: #4d4351;
+  --md-sys-color-primary: #b5c7ed;
+  --md-sys-color-on-primary: #2f4060;
+  --md-sys-color-primary-container: #415373;
+  --md-sys-color-on-primary-container: #d8e3ff;
+  --md-sys-color-secondary: #bec6dc;
+  --md-sys-color-on-secondary: #384052;
+  --md-sys-color-secondary-container: #333c4d;
+  --md-sys-color-on-secondary-container: #b7bfd5;
+  --md-sys-color-tertiary: #ecdcff;
+  --md-sys-color-on-tertiary: #5a4a73;
+  --md-sys-color-tertiary-container: #e0ccfd;
+  --md-sys-color-on-tertiary-container: #51426a;
+  --md-sys-color-error: #fa746f;
+  --md-sys-color-on-error: #490006;
+  --md-sys-color-error-container: #871f21;
+  --md-sys-color-on-error-container: #ff9993;
+  --md-sys-color-surface: #020305;
+  --md-sys-color-surface-container-lowest: #000000;
+  --md-sys-color-surface-container-low: #030407;
+  --md-sys-color-surface-container: #05070a;
+  --md-sys-color-surface-container-high: #07090d;
+  --md-sys-color-surface-container-highest: #090b0f;
+  --md-sys-color-on-surface: #e3e5ef;
+  --md-sys-color-on-surface-variant: #a8abb5;
+  --md-sys-color-outline: #72757e;
+  --md-sys-color-outline-variant: #454850;
 }
 ```
 
