@@ -1,6 +1,6 @@
 /* ==========================================================================
-   ТЕМА ASHUUYA ДЛЯ SHIKIMORI (НА БАЗЕ CITRUS; MONOCOLOR + COSMO)
-   С ПОЛНОЙ АДАПТАЦИЕЙ ПОД SHIKIMORI.RIP / SHIKIMORI.LIVE
+   ТЕМА ASHUUYA 2.0 ДЛЯ SHIKIMORI (MATERIAL 3 EXPRESSIVE; НА БАЗЕ CITRUS)
+   MONOCOLOR + COSMO, С ПОЛНОЙ АДАПТАЦИЕЙ ПОД SHIKIMORI.RIP / SHIKIMORI.LIVE
    --------------------------------------------------------------------------
    12 модулей стилей объединены в этом файле; активных CSS @import нет.
    Шрифты и часть декоративных изображений загружаются по публичным URL.
@@ -33,6 +33,10 @@
                          (экспериментально: на части страниц может не сработать);
      --ash-nav-position  relative — меню уезжает при прокрутке (по умолчанию),
                          sticky — меню закреплено сверху.
+
+   Палитра, формы и движение Material 3 Expressive заданы в разделе 13
+   переменными --md-sys-color-*, --md-sys-shape-corner-*, --md-sys-motion-*.
+   Их можно переопределить в html:root после @import.
    ========================================================================== */
 
 html:root {
@@ -18194,31 +18198,121 @@ body:after {
 
 @media screen and (min-width: 1px) {
   html:root {
-    --white-color: 255, 255, 255;
-    --light-color: 191, 197, 208;
-    --dark-color: 159, 169, 181;
-    --bright-color: 173, 191, 222;
-    --dull-color: 111, 123, 125;
-    --input-color: 100, 106, 115;
-    --hover-bottoms-1: 35, 37, 43;
-    --buttoms-color: 67, 82, 101;
-    --hover-buttoms-2: 156, 98, 25;
-    --very-high-rating: 144, 159, 179;
-    --high-rating: 108, 130, 146;
-    --average-rating: 83, 99, 115;
-    --small-rating: 57, 67, 78;
-    --time-filled: 74, 91, 103;
-    --time-empty: 28, 30, 33;
-    --anime-inprocess: 69, 146, 76;
-    --anime-complete: 41, 107, 47;
-    --manga-inprocess: 189, 15, 86;
-    --manga-complete: 153, 0, 62;
-    --hover-color: 210, 137, 45;
-    --shadows-color: 121, 140, 171;
-    --block-color: 65, 71, 82;
-    --menu-back: 40, 43, 49;
-    --nick-cover: 81, 94, 103;
-    --popup-color: 57, 63, 72;
+    /* Material 3 Expressive: тёмная схема SchemeExpressive (seed #6750A4). */
+    color-scheme: dark;
+
+    --md-ref-typeface-plain: var(--ash-font), "Roboto Flex", Roboto, "Noto Sans", system-ui, sans-serif;
+    --md-ref-typeface-brand: var(--md-ref-typeface-plain);
+
+    --md-sys-color-primary: #79d7c0;
+    --md-sys-color-on-primary: #00382e;
+    --md-sys-color-primary-container: #005143;
+    --md-sys-color-on-primary-container: #95f4dc;
+    --md-sys-color-secondary: #e8b9d4;
+    --md-sys-color-on-secondary: #46263b;
+    --md-sys-color-secondary-container: #5f3c52;
+    --md-sys-color-on-secondary-container: #ffd8ed;
+    --md-sys-color-tertiary: #e0b9ee;
+    --md-sys-color-on-tertiary: #41244f;
+    --md-sys-color-tertiary-container: #593b67;
+    --md-sys-color-on-tertiary-container: #f7d8ff;
+    --md-sys-color-error: #ffb4ab;
+    --md-sys-color-on-error: #690005;
+    --md-sys-color-error-container: #93000a;
+    --md-sys-color-on-error-container: #ffdad6;
+    --md-sys-color-background: #161219;
+    --md-sys-color-on-background: #eadfea;
+    --md-sys-color-surface: #161219;
+    --md-sys-color-on-surface: #eadfea;
+    --md-sys-color-surface-variant: #4d4351;
+    --md-sys-color-on-surface-variant: #cfc2d3;
+    --md-sys-color-surface-dim: #161219;
+    --md-sys-color-surface-bright: #3d373f;
+    --md-sys-color-surface-container-lowest: #110d14;
+    --md-sys-color-surface-container-low: #1f1a21;
+    --md-sys-color-surface-container: #231e25;
+    --md-sys-color-surface-container-high: #2d2830;
+    --md-sys-color-surface-container-highest: #38333b;
+    --md-sys-color-outline: #988d9d;
+    --md-sys-color-outline-variant: #4d4351;
+    --md-sys-color-inverse-surface: #eadfea;
+    --md-sys-color-inverse-on-surface: #342e37;
+    --md-sys-color-inverse-primary: #006b5a;
+    --md-sys-color-surface-tint: #79d7c0;
+    --md-sys-color-shadow: #000000;
+    --md-sys-color-scrim: #000000;
+    --md-sys-color-primary-fixed: #95f4dc;
+    --md-sys-color-primary-fixed-dim: #79d7c0;
+    --md-sys-color-on-primary-fixed: #00201a;
+    --md-sys-color-on-primary-fixed-variant: #005143;
+    --md-sys-color-secondary-fixed: #ffd8ed;
+    --md-sys-color-secondary-fixed-dim: #e8b9d4;
+    --md-sys-color-on-secondary-fixed: #2e1125;
+    --md-sys-color-on-secondary-fixed-variant: #5f3c52;
+    --md-sys-color-tertiary-fixed: #f7d8ff;
+    --md-sys-color-tertiary-fixed-dim: #e0b9ee;
+    --md-sys-color-on-tertiary-fixed: #2b0e39;
+    --md-sys-color-on-tertiary-fixed-variant: #593b67;
+
+    --md-sys-shape-corner-none: 0px;
+    --md-sys-shape-corner-extra-small: 4px;
+    --md-sys-shape-corner-small: 8px;
+    --md-sys-shape-corner-medium: 12px;
+    --md-sys-shape-corner-large: 16px;
+    --md-sys-shape-corner-large-increased: 20px;
+    --md-sys-shape-corner-extra-large: 28px;
+    --md-sys-shape-corner-extra-large-increased: 32px;
+    --md-sys-shape-corner-extra-extra-large: 48px;
+    --md-sys-shape-corner-full: 9999px;
+
+    --md-sys-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+    --md-sys-motion-easing-standard-accelerate: cubic-bezier(0.3, 0, 1, 1);
+    --md-sys-motion-easing-standard-decelerate: cubic-bezier(0, 0, 0, 1);
+    --md-sys-motion-easing-emphasized: cubic-bezier(0.2, 0, 0, 1);
+    --md-sys-motion-easing-emphasized-accelerate: cubic-bezier(0.3, 0, 0.8, 0.15);
+    --md-sys-motion-easing-emphasized-decelerate: cubic-bezier(0.05, 0.7, 0.1, 1);
+    --md-sys-motion-duration-short2: 100ms;
+    --md-sys-motion-duration-short4: 200ms;
+    --md-sys-motion-duration-medium2: 300ms;
+    --md-sys-motion-duration-medium4: 400ms;
+    --md-sys-motion-duration-long2: 500ms;
+
+    --md-sys-state-hover-opacity: 0.08;
+    --md-sys-state-focus-opacity: 0.1;
+    --md-sys-state-pressed-opacity: 0.12;
+    --md-sys-state-dragged-opacity: 0.16;
+
+    --md-sys-elevation-level1: 0 1px 2px rgba(0, 0, 0, 0.3), 0 1px 3px 1px rgba(0, 0, 0, 0.15);
+    --md-sys-elevation-level2: 0 1px 2px rgba(0, 0, 0, 0.3), 0 2px 6px 2px rgba(0, 0, 0, 0.15);
+    --md-sys-elevation-level3: 0 4px 8px 3px rgba(0, 0, 0, 0.15), 0 1px 3px rgba(0, 0, 0, 0.3);
+    --md-sys-elevation-level4: 0 6px 10px 4px rgba(0, 0, 0, 0.15), 0 2px 3px rgba(0, 0, 0, 0.3);
+
+    /* Старые переменные темы — RGB-тройки, привязанные к ролям M3 Expressive. */
+    --white-color: 234, 223, 234;
+    --light-color: 207, 194, 211;
+    --dark-color: 152, 141, 157;
+    --bright-color: 121, 215, 192;
+    --dull-color: 152, 141, 157;
+    --input-color: 152, 141, 157;
+    --hover-bottoms-1: 45, 40, 48;
+    --buttoms-color: 0, 81, 67;
+    --hover-buttoms-2: 121, 215, 192;
+    --very-high-rating: 149, 244, 220;
+    --high-rating: 121, 215, 192;
+    --average-rating: 79, 163, 146;
+    --small-rating: 44, 107, 95;
+    --time-filled: 121, 215, 192;
+    --time-empty: 56, 51, 59;
+    --anime-inprocess: 121, 215, 192;
+    --anime-complete: 79, 163, 146;
+    --manga-inprocess: 232, 185, 212;
+    --manga-complete: 185, 124, 165;
+    --hover-color: 121, 215, 192;
+    --shadows-color: 77, 67, 81;
+    --block-color: 56, 51, 59;
+    --menu-back: 35, 30, 37;
+    --nick-cover: 56, 51, 59;
+    --popup-color: 45, 40, 48;
     --hundred: 1;
   }
 }
@@ -19502,6 +19596,1556 @@ form.rip_toggle_form input[type="checkbox"] {
 
 
 /* ==========================================================================
+   [РАЗДЕЛ 15. MATERIAL 3 EXPRESSIVE (ASHUUYA 2.0)]
+   Слой оформления поверх базовых разделов: форма, цвет, типографика,
+   списки, карточки, кнопки, поля, меню, профиль и RIP-блоки.
+   Токены заданы в разделе 13; их можно переопределить в своих настройках.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. ОСНОВА: ФОН, ТЕКСТ, ССЫЛКИ, ПРОКРУТКА
+   -------------------------------------------------------------------------- */
+
+html {
+  background-color: var(--md-sys-color-surface-container-lowest) !important;
+  color-scheme: dark;
+}
+
+body {
+  color: var(--md-sys-color-on-surface) !important;
+  font-family: var(--ash-font) !important;
+  letter-spacing: 0.009375rem;
+}
+
+body:after {
+  background-color: rgba(22, 18, 25, 0.82) !important;
+}
+
+::selection {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--md-sys-color-outline-variant);
+  border: 3px solid transparent;
+  background-clip: padding-box;
+  border-radius: var(--md-sys-shape-corner-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--md-sys-color-outline);
+}
+
+a,
+a:visited {
+  color: var(--md-sys-color-primary) !important;
+  transition: color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard);
+}
+
+a:hover {
+  color: var(--md-sys-color-primary-fixed-dim) !important;
+}
+
+.b-link,
+.b-mention,
+.b-mention:before,
+.b-mention s,
+.b-mention span {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.b-link:hover,
+.b-mention:hover,
+.b-mention:hover:before,
+.b-mention:hover span,
+.b-mention:hover s {
+  color: var(--md-sys-color-primary-fixed-dim) !important;
+}
+
+.b-nothing_here,
+.b-prgrph,
+.b-spoiler_prgrph {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.line .key,
+.b-input label,
+.b-source .contributors .key {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.line .value {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+}
+
+/* --------------------------------------------------------------------------
+   2. ЗАГОЛОВКИ
+   -------------------------------------------------------------------------- */
+
+header.head h1,
+header.head h2,
+.header.head h1,
+.header.head h2,
+.p-profiles .profile-head .c-brief header.head h1,
+html body .p-profiles .profile-head .c-brief header.head h1 {
+  color: var(--md-sys-color-on-surface) !important;
+  font-family: var(--ash-font) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em;
+  text-shadow: none !important;
+  border-bottom: none !important;
+}
+
+header.head h2 {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+
+header.head h1 a.back:before,
+header.head h2 a.back:before {
+  color: var(--md-sys-color-primary) !important;
+}
+
+/* --------------------------------------------------------------------------
+   3. ВЕРХНЕЕ МЕНЮ, ПОИСК И ПОДМЕНЮ
+   -------------------------------------------------------------------------- */
+
+.l-top_menu-v2,
+.l-top_menu {
+  background: rgba(31, 26, 33, 0.88) !important;
+  border-bottom: 1px solid rgba(77, 67, 81, 0.65) !important;
+  box-shadow: var(--md-sys-elevation-level1) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(1.2);
+  backdrop-filter: blur(18px) saturate(1.2);
+}
+
+.l-top_menu-v2 .menu-icon,
+.l-top_menu-v2 .menu-dropdown > span {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+    color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard);
+}
+
+.l-top_menu-v2 .menu-icon:hover,
+.l-top_menu-v2 .menu-icon.active,
+.l-top_menu-v2 .menu-icon:focus,
+.l-top_menu-v2 .menu-dropdown > span:hover,
+.l-top_menu-v2 .menu-dropdown > span:focus,
+.l-top_menu-v2 .menu-dropdown.active > span {
+  background-color: rgba(121, 215, 192, 0.14) !important;
+  color: var(--md-sys-color-primary) !important;
+}
+
+.l-top_menu-v2 .submenu,
+.l-top_menu-v2 .menu-dropdown .submenu,
+body.p-achievements.p-profiles .l-top_menu-v2 .submenu {
+  background: rgba(35, 30, 37, 0.97) !important;
+  border: 1px solid rgba(77, 67, 81, 0.65) !important;
+  border-radius: 0 0 var(--md-sys-shape-corner-extra-large) var(--md-sys-shape-corner-extra-large) !important;
+  box-shadow: var(--md-sys-elevation-level3) !important;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+.l-top_menu-v2 .submenu > a {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  border-radius: var(--md-sys-shape-corner-large) !important;
+  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+    color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard);
+}
+
+.l-top_menu-v2 .submenu > a:hover,
+.l-top_menu-v2 .submenu > a.active,
+body.p-achievements.p-profiles .l-top_menu-v2 .submenu > a.active {
+  background: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+.l-top_menu-v2 .global-search {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.l-top_menu-v2 .global-search input {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  padding-left: 14px !important;
+  padding-right: 14px !important;
+  box-shadow: none !important;
+  transition: border-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+    box-shadow var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard);
+}
+
+.l-top_menu-v2 .global-search input:focus {
+  border-color: var(--md-sys-color-primary) !important;
+  box-shadow: 0 0 0 1px var(--md-sys-color-primary) !important;
+}
+
+.l-top_menu-v2 .global-search .search-results {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  border-radius: 0 0 var(--md-sys-shape-corner-extra-large) var(--md-sys-shape-corner-extra-large) !important;
+  box-shadow: var(--md-sys-elevation-level3) !important;
+}
+
+.l-top_menu-v2 .global-search .search-results::before,
+.l-top_menu-v2 .global-search .search-results::after {
+  background: linear-gradient(0deg, rgba(45, 40, 48, 0) 0%, rgba(45, 40, 48, 0.95) 100%) !important;
+}
+
+.b-hot_topics-v2 {
+  background: transparent !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.turbolinks-progress-bar {
+  background: var(--md-sys-color-primary) !important;
+  height: 3px !important;
+}
+
+/* --------------------------------------------------------------------------
+   4. СТРАНИЦА И ПОВЕРХНОСТИ
+   -------------------------------------------------------------------------- */
+
+.l-page,
+body#profiles_show .l-page {
+  background-color: rgba(31, 26, 33, 0.92) !important;
+  border-radius: var(--md-sys-shape-corner-extra-large) !important;
+  box-shadow: 0 0 0 1px rgba(77, 67, 81, 0.55), var(--md-sys-elevation-level2) !important;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.b-block,
+.subcontent {
+  color: var(--md-sys-color-on-surface);
+}
+
+.b-shiki_editor,
+.b-dialog,
+.b-topic,
+.b-message {
+  color: var(--md-sys-color-on-surface);
+}
+
+/* --------------------------------------------------------------------------
+   5. КНОПКИ, ССЫЛКИ-КНОПКИ, ДЕЙСТВИЯ
+   -------------------------------------------------------------------------- */
+
+.b-button,
+a.b-button,
+a.start.b-button,
+a.stop.b-button,
+.b-form .cancel,
+.b-shiki_editor footer .preview,
+.b-shiki_editor footer .hide,
+.b-shiki_editor footer .cancel,
+.b-shiki_editor.previewed footer .unpreview,
+.b-shiki_editor-v2 .hide,
+.b-poll .poll-actions .abstain,
+.block.edit-page.pages a.cancel,
+.b-table .actions a,
+.b-show_more,
+.b-show_more-more .hide-more,
+.block.genres .b-spoiler label,
+.b-forums .reload,
+.b-options-floated .action {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid rgba(77, 67, 81, 0.5) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  padding: 9px 18px !important;
+  font-family: var(--ash-font) !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  line-height: 1.25 !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-emphasized),
+    color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-emphasized),
+    box-shadow var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-emphasized),
+    transform var(--md-sys-motion-duration-short2) var(--md-sys-motion-easing-emphasized) !important;
+}
+
+.b-button:hover,
+a.b-button:hover,
+a.start.b-button:hover,
+a.stop.b-button:hover,
+.b-form .cancel:hover,
+.b-shiki_editor footer .preview:hover,
+.b-shiki_editor footer .hide:hover,
+.b-shiki_editor footer .cancel:hover,
+.b-shiki_editor.previewed footer .unpreview:hover,
+.b-shiki_editor-v2 .hide:hover,
+.b-poll .poll-actions .abstain:hover,
+.block.edit-page.pages a.cancel:hover,
+.b-table .actions a:hover,
+.b-show_more:hover,
+.b-show_more-more .hide-more:hover,
+.block.genres .b-spoiler label:hover,
+.b-forums .reload:hover,
+.b-options-floated .action:hover {
+  background-color: var(--md-sys-color-surface-container-highest) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  box-shadow: var(--md-sys-elevation-level1) !important;
+  transform: translateY(-1px);
+}
+
+input[type="submit"],
+.b-form input[type="submit"],
+.b-form input[type="submit"][disabled],
+.b-form input[type="submit"].disabled,
+.b-input input[type="submit"],
+.b-link_button,
+.b-poll .poll-actions .vote {
+  background-color: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  border: none !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  padding: 10px 20px !important;
+  font-family: var(--ash-font) !important;
+  font-size: 0.875rem !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-emphasized),
+    color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-emphasized),
+    box-shadow var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-emphasized),
+    transform var(--md-sys-motion-duration-short2) var(--md-sys-motion-easing-emphasized) !important;
+}
+
+input[type="submit"]:hover,
+.b-form input[type="submit"]:hover,
+.b-input input[type="submit"]:hover,
+.b-link_button:hover,
+.b-poll .poll-actions .vote:hover {
+  background-color: var(--md-sys-color-primary-fixed-dim) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  box-shadow: var(--md-sys-elevation-level1) !important;
+  transform: translateY(-1px);
+}
+
+.b-button:active,
+a.b-button:active,
+a.start.b-button:active,
+a.stop.b-button:active,
+.b-form .cancel:active,
+.b-shiki_editor footer .preview:active,
+.b-shiki_editor footer .hide:active,
+.b-shiki_editor footer .cancel:active,
+input[type="submit"]:active,
+.b-form input[type="submit"]:active,
+.b-input input[type="submit"]:active,
+.b-link_button:active,
+.b-poll .poll-actions .vote:active,
+.b-poll .poll-actions .abstain:active {
+  transform: scale(0.97);
+}
+
+input[type="submit"][disabled],
+.b-form input[type="submit"][disabled],
+.b-form input[type="submit"].disabled,
+.b-input input[type="submit"][disabled],
+.btn-rip-save:disabled,
+.block-rip-sync .b-button:disabled {
+  background-color: var(--md-sys-color-surface-container-highest) !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  opacity: 0.6 !important;
+  box-shadow: none !important;
+  transform: none !important;
+  cursor: not-allowed !important;
+}
+
+.b-form a.remove,
+.btn-rip-delete {
+  background: var(--md-sys-color-error-container) !important;
+  color: var(--md-sys-color-on-error-container) !important;
+  border: 1px solid rgba(255, 180, 171, 0.35) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  padding: 9px 18px !important;
+  box-shadow: none !important;
+}
+
+.b-form a.remove:hover,
+.btn-rip-delete:hover {
+  background: var(--md-sys-color-error) !important;
+  color: var(--md-sys-color-on-error) !important;
+}
+
+/* --------------------------------------------------------------------------
+   6. ПОЛЯ ВВОДА, ФОРМЫ, РЕДАКТОР
+   -------------------------------------------------------------------------- */
+
+input[type="text"],
+input[type="search"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="url"],
+input[type="tel"],
+textarea,
+select,
+.b-input input[type="text"],
+.b-input input[type="password"],
+.b-input input[type="email"],
+.b-input textarea[type="text"],
+.b-input textarea[type="password"],
+.b-input textarea[type="email"],
+.b-shiki_editor .body .editor textarea {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-large) !important;
+  box-shadow: none !important;
+  font-family: var(--ash-font) !important;
+  transition: border-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+    box-shadow var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard) !important;
+}
+
+input[type="text"]:focus,
+input[type="search"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+input[type="url"]:focus,
+input[type="tel"]:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--md-sys-color-primary) !important;
+  box-shadow: 0 0 0 1px var(--md-sys-color-primary) !important;
+  outline: none !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--md-sys-color-outline) !important;
+}
+
+option,
+select {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-input label {
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.b-input .hint {
+  color: var(--md-sys-color-outline) !important;
+}
+
+input[type="checkbox"]:before,
+.b-input input[type="checkbox"]:before {
+  color: var(--md-sys-color-outline) !important;
+}
+
+input[type="checkbox"]:checked:before,
+.b-input input[type="checkbox"]:checked:before {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.b-input input[type="radio"],
+input[type="radio"] {
+  accent-color: var(--md-sys-color-primary) !important;
+}
+
+.b-shiki_editor {
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  border: 1px solid rgba(77, 67, 81, 0.55) !important;
+  border-radius: var(--md-sys-shape-corner-extra-large) !important;
+  box-shadow: none !important;
+}
+
+.b-shiki_editor footer .about-bb_codes:hover:before {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.b-quote {
+  background: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  border: none !important;
+  border-left: 4px solid var(--md-sys-color-tertiary) !important;
+  border-radius: var(--md-sys-shape-corner-medium) !important;
+  box-shadow: none !important;
+}
+
+.b-poll {
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  border: 1px solid rgba(77, 67, 81, 0.55) !important;
+  border-radius: var(--md-sys-shape-corner-large-increased) !important;
+  padding: 14px 18px !important;
+}
+
+.p-user_rates-index .list-lines tr.edit-form form {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-large-increased) !important;
+  box-shadow: var(--md-sys-elevation-level2) !important;
+}
+
+/* --------------------------------------------------------------------------
+   7. СПИСКИ, ТАБЛИЦЫ, ФИЛЬТРЫ
+   -------------------------------------------------------------------------- */
+
+.b-table th {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  font-size: 0.75rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.03125rem;
+  padding: 12px 16px !important;
+  border-color: transparent !important;
+}
+
+.b-table td {
+  padding: 12px 16px !important;
+  border-color: rgba(77, 67, 81, 0.45) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-table tr.border {
+  border-color: rgba(77, 67, 81, 0.45) !important;
+}
+
+.b-block_list li {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  padding: 10px 14px !important;
+  border-radius: var(--md-sys-shape-corner-medium) !important;
+  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+    color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard) !important;
+}
+
+.b-block_list li:hover,
+.b-block_list li.selected {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-block_list li.selected {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+.b-block_list li a {
+  color: inherit !important;
+}
+
+.p-user_rates-index .list-lines tr .name a {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.p-user_rates-index .list-lines tr .name a:hover {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.p-user_rates-index .list-lines tr td,
+.p-user_rates-index .list-lines tr td a,
+.p-user_rates-index .list-lines tr td span {
+  line-height: calc(1.5em * var(--ash-density, 1)) !important;
+}
+
+tr.user_rate td {
+  padding-top: calc(16px * var(--ash-density, 1)) !important;
+  padding-bottom: calc(16px * var(--ash-density, 1)) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-color: rgba(77, 67, 81, 0.35) !important;
+}
+
+tr.user_rate.selectable.editable:after {
+  top: 50% !important;
+  left: 0 !important;
+  height: calc(56px * var(--ash-density, 1)) !important;
+  padding-top: 0 !important;
+  border-radius: var(--md-sys-shape-corner-large) !important;
+  background: transparent !important;
+  transform: translateY(-50%) !important;
+  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard) !important;
+}
+
+tr.user_rate.selectable.editable:hover:after {
+  transform: translateY(-50%) !important;
+  background: rgba(121, 215, 192, 0.1) !important;
+  border-radius: var(--md-sys-shape-corner-large) !important;
+  box-shadow: none !important;
+}
+
+.p-user_rates-index .list-lines .selectable:hover,
+.p-userlist_comparer .comparer table .selectable:hover {
+  color: var(--md-sys-color-on-surface) !important;
+  transform: none !important;
+  background: rgba(121, 215, 192, 0.08) !important;
+}
+
+.p-user_rates-index .stat-categories .category {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  padding: 4px 12px !important;
+  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+    color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard) !important;
+}
+
+.p-user_rates-index .stat-categories .category:hover {
+  color: var(--md-sys-color-on-surface) !important;
+  background: var(--md-sys-color-surface-container-high) !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.p-user_rates-index .stat-categories .category.active {
+  color: var(--md-sys-color-on-primary-container) !important;
+  background: var(--md-sys-color-primary-container) !important;
+}
+
+.p-user_rates-index .list-groups .summary.lines {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.p-user_rates-index .l-content .order-control {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.p-user_rates-index .l-content .order-control:hover {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.p-user_rates-index .list-lines tr td .episodes_total,
+.p-user_rates-index .list-lines tr td .episodes_total:before,
+.p-user_rates-index .list-lines tr td .episodes_total:after {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.b-options-floated,
+.b-options-floated a,
+.b-options-floated .link {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.b-options-floated a:hover,
+.b-options-floated .link:hover {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.b-options-floated .link,
+.b-options-floated a {
+  border-radius: var(--md-sys-shape-corner-full) !important;
+}
+
+.p-userlist_comparer .comparer table .exact-same,
+.p-userlist_comparer .legend .exact-same {
+  background-color: rgba(121, 215, 192, 0.22) !important;
+  border-radius: var(--md-sys-shape-corner-small) !important;
+}
+
+.p-userlist_comparer .comparer table .almost-same,
+.p-userlist_comparer .legend .almost-same {
+  background-color: rgba(224, 185, 238, 0.2) !important;
+  border-radius: var(--md-sys-shape-corner-small) !important;
+}
+
+.b-show_more-more .hide-more {
+  margin-top: 8px;
+}
+
+/* --------------------------------------------------------------------------
+   8. КАРТОЧКИ КАТАЛОГА И СТАТУСЫ
+   -------------------------------------------------------------------------- */
+
+.b-catalog_entry {
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  border: 1px solid rgba(77, 67, 81, 0.45) !important;
+  border-radius: var(--md-sys-shape-corner-large-increased) !important;
+  padding: 8px !important;
+  box-shadow: none !important;
+  transition: transform var(--md-sys-motion-duration-medium2) var(--md-sys-motion-easing-emphasized),
+    box-shadow var(--md-sys-motion-duration-medium2) var(--md-sys-motion-easing-emphasized),
+    background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard) !important;
+}
+
+.b-catalog_entry:hover,
+.p-dashboard .l-content .b-catalog_entry:hover,
+.b-message .b-catalog_entry:hover,
+.l-content.swiss .b-catalog_entry:hover {
+  background-color: var(--md-sys-color-surface-container) !important;
+  box-shadow: var(--md-sys-elevation-level3) !important;
+  transform: translateY(-4px) !important;
+}
+
+.b-catalog_entry .cover .image-cutter,
+.p-profiles .b-catalog_entry .image-cutter,
+#profiles_show .cc-favourites .image-cutter,
+.p-profiles-favorites .cc-favourites > .c-character .image-cutter,
+.p-profiles-favorites .cc-favourites > .c-anime .image-cutter,
+.p-profiles-favorites .cc-favourites > .c-manga .image-cutter {
+  border-radius: var(--md-sys-shape-corner-large) !important;
+  box-shadow: none !important;
+}
+
+.b-catalog_entry .cover .title,
+.b-catalog_entry .cover .misc,
+.b-catalog_entry-tooltip .inner .text {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-catalog_entry .cover .misc span {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.b-catalog_entry.completed {
+  background-color: #133d37 !important;
+}
+
+.b-catalog_entry.watching {
+  background-color: #004a3e !important;
+}
+
+.b-catalog_entry.planned {
+  background-color: #4a3042 !important;
+}
+
+.b-catalog_entry.on_hold {
+  background-color: #4b3159 !important;
+}
+
+.b-catalog_entry.dropped {
+  background-color: #6b1f25 !important;
+}
+
+.b-catalog_entry.rewatching {
+  background-color: #2f4a4d !important;
+}
+
+.b-catalog_entry.completed .cover .misc span,
+.b-catalog_entry.completed .cover .title span {
+  color: var(--md-sys-color-primary-fixed) !important;
+}
+
+.b-catalog_entry.watching .cover .misc span,
+.b-catalog_entry.watching .cover .title span {
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+.b-catalog_entry.planned .cover .misc span,
+.b-catalog_entry.planned .cover .title span {
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+
+.b-catalog_entry.on_hold .cover .misc span,
+.b-catalog_entry.on_hold .cover .title span {
+  color: var(--md-sys-color-on-tertiary-container) !important;
+}
+
+.b-catalog_entry.dropped .cover .misc span,
+.b-catalog_entry.dropped .cover .title span {
+  color: var(--md-sys-color-on-error-container) !important;
+}
+
+.b-catalog_entry.rewatching .cover .misc span,
+.b-catalog_entry.rewatching .cover .title span {
+  color: var(--md-sys-color-primary-fixed-dim) !important;
+}
+
+.b-catalog_entry.planned .image-decor::after {
+  background-color: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+}
+
+.b-catalog_entry.watching .image-decor::after {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+}
+
+.b-catalog_entry.completed .image-decor::after {
+  background-color: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+}
+
+.b-catalog_entry.dropped .image-decor::after {
+  background-color: var(--md-sys-color-error) !important;
+  color: var(--md-sys-color-on-error) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+}
+
+.b-catalog_entry.on_hold .image-decor::after {
+  background-color: var(--md-sys-color-tertiary) !important;
+  color: var(--md-sys-color-on-tertiary) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+}
+
+.b-catalog_entry.rewatching .image-decor::after {
+  background-color: var(--md-sys-color-secondary) !important;
+  color: var(--md-sys-color-on-secondary) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+}
+
+/* --------------------------------------------------------------------------
+   9. КНОПКИ СПИСКА И ОЦЕНКИ
+   -------------------------------------------------------------------------- */
+
+.b-add_to_list .trigger,
+.b-add_to_list .option {
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  padding: 7px 14px !important;
+  font-family: var(--ash-font) !important;
+  font-size: 0.8125rem !important;
+  font-weight: 500 !important;
+  border: 1px solid rgba(77, 67, 81, 0.45) !important;
+  box-shadow: none !important;
+  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+    color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard) !important;
+}
+
+.b-add_to_list.completed .trigger,
+.b-add_to_list.completed .option {
+  background: #133d37 !important;
+  color: var(--md-sys-color-primary-fixed) !important;
+}
+
+.b-add_to_list.watching .trigger,
+.b-add_to_list.watching .option {
+  background: #004a3e !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+.b-add_to_list.planned .trigger,
+.b-add_to_list.planned .option {
+  background: #4a3042 !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+
+.b-add_to_list.on_hold .trigger,
+.b-add_to_list.on_hold .option {
+  background: #4b3159 !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
+}
+
+.b-add_to_list.dropped .trigger,
+.b-add_to_list.dropped .option {
+  background: #6b1f25 !important;
+  color: var(--md-sys-color-on-error-container) !important;
+}
+
+.b-add_to_list.rewatching .trigger,
+.b-add_to_list.rewatching .option {
+  background: #2f4a4d !important;
+  color: var(--md-sys-color-primary-fixed-dim) !important;
+}
+
+.b-add_to_list .trigger:hover,
+.b-add_to_list .option:hover {
+  filter: brightness(1.12);
+}
+
+.b-add_to_list .expanded-options {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-large-increased) !important;
+  box-shadow: var(--md-sys-elevation-level3) !important;
+}
+
+.b-add_to_list .expanded-options .remove-trigger .text {
+  color: var(--md-sys-color-error) !important;
+}
+
+.b-rate .stars.score,
+.b-rate .stars.hover {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.b-rate .stars.background {
+  color: var(--md-sys-color-surface-container-highest) !important;
+}
+
+.b-rate .text-score,
+.b-rate .score-notice {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.b-user_rate .rate-show .note {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+/* --------------------------------------------------------------------------
+   10. ТЕГИ, СТАТУСЫ, БЕЙДЖИ
+   -------------------------------------------------------------------------- */
+
+.b-tag,
+.b-anime_status_tag,
+.line .b-tag,
+.tags .b-tag,
+.tags .b-anime_status_tag,
+.p-animes-show .other-names,
+.p-mangas-show .other-names,
+.p-ranobe-show .other-names,
+.p-animes-show .more-info,
+.p-mangas-show .more-info,
+.p-ranobe-show .more-info {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  border: none !important;
+  border-bottom: none !important;
+  border-radius: var(--md-sys-shape-corner-small) !important;
+  padding: 4px 10px !important;
+  font-size: 0.75rem !important;
+  font-weight: 500 !important;
+  line-height: 1.25 !important;
+  box-shadow: none !important;
+  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+    color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard) !important;
+}
+
+.tags .b-tag:hover,
+.line .b-tag:hover,
+.b-tag:hover,
+.tags .b-anime_status_tag:hover,
+.p-animes-show .other-names:hover,
+.p-mangas-show .other-names:hover,
+.p-ranobe-show .other-names:hover,
+.p-animes-show .more-info:hover,
+.p-mangas-show .more-info:hover,
+.p-ranobe-show .more-info:hover {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+  box-shadow: none !important;
+}
+
+.b-anime_status_tag.episode,
+.b-anime_status_tag.studio {
+  background-color: var(--md-sys-color-tertiary-container) !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  padding: 3px 10px !important;
+}
+
+.history-page span > a:before {
+  border: none !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  font-weight: 500 !important;
+}
+
+.history-page a[href ^= "/a"]:before {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+.history-page a[href ^= "/m"]:before {
+  background-color: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+
+.history-page a[href ^= "/r"]:before {
+  background-color: var(--md-sys-color-tertiary-container) !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
+}
+
+/* --------------------------------------------------------------------------
+   11. КОММЕНТАРИИ, ДИАЛОГИ, ТЕМЫ, СООБЩЕНИЯ
+   -------------------------------------------------------------------------- */
+
+.b-comment,
+.b-dialog,
+.b-topic,
+.b-message {
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  border: 1px solid rgba(77, 67, 81, 0.5) !important;
+  border-radius: var(--md-sys-shape-corner-large-increased) !important;
+  margin: 10px 0 !important;
+  padding: 14px 18px !important;
+  box-shadow: none !important;
+}
+
+.b-comment:hover {
+  border-color: rgba(121, 215, 192, 0.35) !important;
+}
+
+.b-db_entry-note {
+  border-bottom: 1px solid rgba(77, 67, 81, 0.55) !important;
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+}
+
+.b-comment > .inner div.body,
+.b-message > .inner div.body,
+.b-dialog > .inner div.body {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  font-size: 0.875rem !important;
+  line-height: 1.5 !important;
+}
+
+.b-comment > .inner .name-date .name,
+.b-comment > .inner header .name-date a.name,
+.b-topic > .inner header .name-date a.name,
+.b-dialog > .inner header .name-date a.name,
+.b-message > .inner header .name-date a.name {
+  color: var(--md-sys-color-on-surface) !important;
+  font-weight: 700 !important;
+}
+
+.b-comment > .inner header .name-date .time,
+.b-topic > .inner header .name-date .time,
+.b-comment > .inner .was_updated div,
+.b-topic > .inner .was_updated div {
+  color: var(--md-sys-color-outline) !important;
+}
+
+.b-comments .comments-loader,
+.b-comments .comments-hider,
+.b-comments .comments-expander,
+.b-comments .faye-loader,
+.b-topic .faye-loader {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: none !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  padding: 8px 16px !important;
+  box-shadow: none !important;
+}
+
+.b-comments .comments-loader:hover,
+.b-comments .comments-hider:hover,
+.b-comments .comments-expander:hover,
+.b-comments .faye-loader:hover,
+.b-topic .faye-loader:hover {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+.b-height_shortener .shade {
+  background-image: none !important;
+}
+
+.b-height_shortener .expand,
+.b-height_shortener .expand:hover {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.b-comments .comments-collapser,
+.b-spoiler .content .after:before {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.b-user.named_avatar .name {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-user.named_avatar .name:hover {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.b-user.named_avatar img {
+  border-radius: var(--md-sys-shape-corner-medium) !important;
+}
+
+.b-user.named_avatar:hover img {
+  border-color: var(--md-sys-color-primary) !important;
+  border-radius: var(--md-sys-shape-corner-medium) !important;
+}
+
+/* --------------------------------------------------------------------------
+   12. МОДАЛЬНЫЕ ОКНА, ПОДСКАЗКИ, УВЕДОМЛЕНИЯ
+   -------------------------------------------------------------------------- */
+
+.x1200 .b-modal > .inner,
+.b-modal > .inner {
+  background: var(--md-sys-color-surface-container-high) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-extra-large) !important;
+  box-shadow: var(--md-sys-elevation-level4) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.tooltip-inner,
+#profiles_show .tooltip-inner,
+.b-catalog_entry-tooltip .inner {
+  background-color: var(--md-sys-color-surface-container-highest) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-large-increased) !important;
+  box-shadow: var(--md-sys-elevation-level3) !important;
+}
+
+.b-catalog_entry-tooltip .inner .line .value,
+.b-catalog_entry-tooltip .inner a.name {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-catalog_entry-tooltip .inner a.name:hover {
+  color: var(--md-sys-color-primary) !important;
+}
+
+/* --------------------------------------------------------------------------
+   13. ПРОФИЛЬ, СТАТИСТИКА, ИЗБРАННОЕ
+   -------------------------------------------------------------------------- */
+
+.p-profiles .profile-head .c-brief .avatar img {
+  border-radius: var(--md-sys-shape-corner-extra-large) !important;
+  box-shadow: 0 0 0 4px rgba(121, 215, 192, 0.28), var(--md-sys-elevation-level3) !important;
+}
+
+.profile-actions .mail,
+.profile-actions .talk,
+.profile-actions .fav-remove,
+.profile-actions .ban,
+.profile-actions .fav-add,
+.profile-actions .settings,
+.profile-actions .ignore-add,
+.profile-actions .ignore-remove {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-primary) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  box-shadow: none !important;
+  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+    color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard) !important;
+}
+
+.profile-actions .mail:hover,
+.profile-actions .talk:hover,
+.profile-actions .fav-remove:hover,
+.profile-actions .ban:hover,
+.profile-actions .fav-add:hover,
+.profile-actions .settings:hover,
+.profile-actions .ignore-add:hover,
+.profile-actions .ignore-remove:hover {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+.b-stats_bar,
+.p-profiles .profile-head .c-info .c-lists-info .b-stats_bar {
+  background: transparent !important;
+  border-radius: var(--md-sys-shape-corner-large) !important;
+}
+
+.b-stats_bar .title,
+.b-stats_bar a.title,
+.b-stats_bar a.title:hover {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-stats_bar.anime .stat_name,
+.b-stats_bar.manga .stat_name,
+.b-stats_bar.anime .title:before,
+.b-stats_bar.manga .title:before {
+  background: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+  border: none !important;
+  border-radius: var(--md-sys-shape-corner-large) !important;
+  box-shadow: none !important;
+}
+
+.b-stats_bar .stat_name:after,
+.b-stats_bar .stat_name:before,
+.b-stats_bar .stat_name .size {
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+.b-stats_bar.anime .stat_name[data-type="watching,rewatching"],
+.b-stats_bar.manga .stat_name[data-type="watching,rewatching"] {
+  background: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.b-stats_bar.anime .stat_name[data-type="watching,rewatching"] .size,
+.b-stats_bar.manga .stat_name[data-type="watching,rewatching"] .size {
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+
+.b-stats_bar.anime .stat_name[data-type="planned"],
+.b-stats_bar.manga .stat_name[data-type="planned"] {
+  background: var(--md-sys-color-tertiary-container) !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.b-stats_bar.anime .stat_name[data-type="planned"] .size,
+.b-stats_bar.manga .stat_name[data-type="planned"] .size {
+  color: var(--md-sys-color-on-tertiary-container) !important;
+}
+
+.b-stats_bar.anime .stat_name[data-type="on_hold"],
+.b-stats_bar.manga .stat_name[data-type="on_hold"] {
+  background: var(--md-sys-color-surface-container-highest) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.b-stats_bar.anime .stat_name[data-type="on_hold"] .size,
+.b-stats_bar.manga .stat_name[data-type="on_hold"] .size {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-stats_bar.anime .stat_name[data-type="dropped"],
+.b-stats_bar.manga .stat_name[data-type="dropped"] {
+  background: var(--md-sys-color-error-container) !important;
+  color: var(--md-sys-color-on-error-container) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.b-stats_bar.anime .stat_name[data-type="dropped"] .size,
+.b-stats_bar.manga .stat_name[data-type="dropped"] .size {
+  color: var(--md-sys-color-on-error-container) !important;
+}
+
+.b-stats_bar.anime .stat_name[data-type="completed"],
+.b-stats_bar.manga .stat_name[data-type="completed"] {
+  background: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.b-stats_bar.anime .stat_name[data-type="completed"] .size,
+.b-stats_bar.manga .stat_name[data-type="completed"] .size,
+.b-stats_bar.anime .stat_name[data-type="completed"]:before {
+  color: var(--md-sys-color-on-primary) !important;
+}
+
+.b-stats_bar .bar {
+  background-color: var(--md-sys-color-surface-container-highest) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  overflow: hidden;
+}
+
+.b-stats_bar.anime .bar .first,
+.b-stats_bar.manga .bar .first {
+  background-color: var(--md-sys-color-primary) !important;
+}
+
+.b-stats_bar.anime .bar .second,
+.b-stats_bar.manga .bar .second {
+  background-color: var(--md-sys-color-secondary) !important;
+}
+
+.b-stats_bar .bar .third {
+  background-color: var(--md-sys-color-tertiary) !important;
+}
+
+.p-profiles .profile-head .c-history .entry .misc,
+.p-profiles .profile-head .c-history .entry .misc.date {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.activity .graph.vertical .line .x_label {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.p-profiles-show .activity .title {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.qa-panel:hover {
+  background-color: rgba(35, 30, 37, 0.88) !important;
+  border-radius: var(--md-sys-shape-corner-extra-large-increased) !important;
+  box-shadow: var(--md-sys-elevation-level3) !important;
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+.qa-panel:after {
+  background: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-primary) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  box-shadow: var(--md-sys-elevation-level2) !important;
+}
+
+.qa-link {
+  border-radius: var(--md-sys-shape-corner-large) !important;
+}
+
+.qa-panel:hover .qa-link {
+  background-color: var(--md-sys-color-surface-container-highest) !important;
+}
+
+.qa-link:hover {
+  background-color: var(--md-sys-color-primary-container) !important;
+}
+
+.qa-link:before {
+  background-color: var(--md-sys-color-surface-container-highest) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-medium) !important;
+  box-shadow: var(--md-sys-elevation-level2) !important;
+  text-shadow: none !important;
+}
+
+.id-01,
+.id-0 {
+  border-radius: var(--md-sys-shape-corner-extra-large) !important;
+  box-shadow: var(--md-sys-elevation-level3) !important;
+}
+
+.id-01__button,
+.id-0__button {
+  background: var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+}
+
+.id-01__button.active,
+.id-0__button.active {
+  background: var(--md-sys-color-primary) !important;
+  box-shadow: 0 0 0 4px rgba(121, 215, 192, 0.25) !important;
+}
+
+.p-profiles .cc-favourites .c-column {
+  border-radius: var(--md-sys-shape-corner-large) !important;
+}
+
+.p-profiles .cc-favourites .cover .image-decor::before {
+  border-radius: var(--md-sys-shape-corner-small) !important;
+  background: rgba(35, 30, 37, 0.85) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  text-shadow: none !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* --------------------------------------------------------------------------
+   14. SHIKIMORI.RIP: НАСТРОЙКИ, АККАУНТ, ПЕРЕКЛЮЧАТЕЛИ
+   -------------------------------------------------------------------------- */
+
+.subheadline .rip_switch-holder,
+.subheadline form.rip_toggle_form {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.rip_switch-holder .rip-switch,
+form.rip_toggle_form label {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  font-size: 0.75rem !important;
+  font-weight: 500 !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  transition: color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard) !important;
+}
+
+.rip_switch-holder .rip-switch:hover,
+form.rip_toggle_form label:hover {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.rip_switch-holder .rip-switch:has(input:checked),
+form.rip_toggle_form label:has(input:checked) {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.block-rip-settings,
+.block-rip-info,
+.block-rip-account-type,
+.sync-time-status {
+  background: var(--md-sys-color-surface-container-low) !important;
+  border: 1px solid rgba(77, 67, 81, 0.55) !important;
+  border-radius: var(--md-sys-shape-corner-extra-large) !important;
+  box-shadow: none !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.block-rip-account-type.is-active {
+  background: var(--md-sys-color-primary-container) !important;
+  border-color: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+.block-rip-title {
+  color: var(--md-sys-color-on-surface) !important;
+  border-bottom: 1px solid rgba(77, 67, 81, 0.55) !important;
+  padding-bottom: 8px !important;
+}
+
+.block-rip-account-type__header strong,
+.sync-time-status strong {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.sync-time-status small {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.block-rip-badge {
+  background: var(--md-sys-color-tertiary-container) !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  padding: 3px 10px !important;
+  font-weight: 500 !important;
+}
+
+.block-rip-list li {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.block-rip-list li::before {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.block-rip-settings .b-input.boolean,
+.block-rip-sync .b-input.boolean {
+  border-radius: var(--md-sys-shape-corner-medium) !important;
+  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard) !important;
+}
+
+.block-rip-settings .b-input.boolean:hover,
+.block-rip-sync .b-input.boolean:hover {
+  background: var(--md-sys-color-surface-container-high) !important;
+}
+
+.block-rip-settings .b-input.boolean label,
+.block-rip-sync .b-input.boolean label {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.block-rip-settings .b-input.boolean label:hover,
+.block-rip-sync .b-input.boolean label:hover {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.btn-rip-save,
+.block-rip-sync .b-button {
+  background-color: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  border: none !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  padding: 10px 20px !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+}
+
+.btn-rip-save:hover:not(:disabled),
+.block-rip-sync .b-button:hover:not(:disabled) {
+  background-color: var(--md-sys-color-primary-fixed-dim) !important;
+  color: var(--md-sys-color-on-primary) !important;
+}
+
+.b-account_dialog-overlay {
+  background: rgba(0, 0, 0, 0.72) !important;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.b-account_dialog {
+  background: var(--md-sys-color-surface-container-high) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-extra-large) !important;
+  box-shadow: var(--md-sys-elevation-level4) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-account_dialog h3 {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-account_dialog .de\73 cription {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.b-account_dialog .b-input input {
+  background: var(--md-sys-color-surface-container-highest) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-corner-large) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-account_dialog .buttons .btn-secondary {
+  background: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+  border: none !important;
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  padding: 9px 18px !important;
+}
+
+.b-account_dialog .buttons .btn-secondary:hover {
+  background: var(--md-sys-color-secondary) !important;
+  color: var(--md-sys-color-on-secondary) !important;
+}
+
+.b-from_rip_marker,
+.b-shiki_sync_marker,
+.b-sync_to_shiki_marker,
+.b-synced_marker {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.b-consensus,
+.b-useful_form {
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  border: 1px solid rgba(77, 67, 81, 0.55) !important;
+  border-radius: var(--md-sys-shape-corner-large-increased) !important;
+}
+
+/* --------------------------------------------------------------------------
+   15. ДОПОЛНИТЕЛЬНЫЕ ЭЛЕМЕНТЫ И КОНТРАСТ
+   -------------------------------------------------------------------------- */
+
+.b-options-floated .action,
+.b-options-floated .action:hover {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-options-floated.mobile-phone_portrait a,
+.b-options-floated.mobile-phone a {
+  border-radius: var(--md-sys-shape-corner-full) !important;
+}
+
+.b-menu-links a,
+.b-menu-links .link {
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  color: var(--md-sys-color-primary) !important;
+}
+
+.b-menu-links a:hover,
+.b-menu-links .link:hover {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+@media (prefers-contrast: more) {
+  .l-page,
+  .b-catalog_entry,
+  .b-comment,
+  .b-dialog,
+  .b-topic,
+  .b-message,
+  .b-table th,
+  .b-button,
+  input[type="text"],
+  input[type="search"],
+  input[type="email"],
+  input[type="password"],
+  textarea,
+  select {
+    border-color: var(--md-sys-color-outline) !important;
+  }
+
+  a,
+  .b-link,
+  .b-mention {
+    text-decoration: underline !important;
+  }
+}
+
+
+/* ==========================================================================
    [ЗАГЛУШКИ ДЛЯ ОБЛОЖЕК]
    Пока картинка не загрузилась, на её месте мягко пульсирует подложка.
    Пульсация затухает сама через три прохода и не тратит ресурсы постоянно.
@@ -19608,14 +21252,29 @@ tr.user_rate.selectable.editable:after {
   }
 
   .l-page,
+  body#profiles_show .l-page,
   .b-container,
   .b-wrapper,
   .c-column,
   .b-block,
   .b-table,
   .b-catalog_entry,
+  .b-catalog_entry.completed,
+  .b-catalog_entry.watching,
+  .b-catalog_entry.planned,
+  .b-catalog_entry.on_hold,
+  .b-catalog_entry.dropped,
+  .b-catalog_entry.rewatching,
   .b-comment,
-  .b-topic {
+  .b-topic,
+  .b-message,
+  .b-dialog,
+  .b-shiki_editor,
+  .b-poll,
+  .block-rip-settings,
+  .block-rip-info,
+  .block-rip-account-type,
+  .sync-time-status {
     background: transparent !important;
     box-shadow: none !important;
     border-color: #bbb !important;
@@ -19634,7 +21293,14 @@ tr.user_rate.selectable.editable:after {
   .b-anime_status_tag,
   .b-tag,
   .b-user_rate,
-  .b-rate {
+  .b-rate,
+  .b-add_to_list .trigger,
+  .b-add_to_list .option,
+  .b-nothing_here,
+  .b-prgrph,
+  .b-spoiler_prgrph,
+  .line .key,
+  .line .value {
     color: #000 !important;
     background: transparent !important;
     box-shadow: none !important;

@@ -1,9 +1,10 @@
-# Ashuuya — Citrus-based-vibecoded ShikimoriRIP theme
+# Ashuuya 2.0 — Material 3 Expressive theme for Shikimori RIP
 
-Тема оформления для Shikimori RIP. Citrus, Monocolor и Cosmo — её исходные компоненты.
+Тема оформления для Shikimori RIP. Базой остаются Citrus, Monocolor и Cosmo, а поверх них работает слой **Material 3 Expressive**: тёмная палитра, крупные скругления, вытянутые кнопки, тональные поверхности и списки по спецификации M3.
 
 ## Что означают компоненты
 
+- **Material 3 Expressive** — слой оформления 2.0: цветовые роли, форма, типографика, списки, карточки, кнопки, поля и модальные окна.
 - **Citrus** — базовый дизайн профиля и боковых списков (`prof_form_citrus`).
 - **Monocolor** — оформление списков и связанные монохромные элементы (`q02_monocolor_citrus_list`).
 - **Cosmo** — дополнительные компоненты Cosmo, включая панель быстрого доступа и слайдеры профиля.
@@ -55,6 +56,34 @@ html:root {
 | `--ash-nav-position` | `relative` — меню уезжает при прокрутке, `sticky` — остаётся сверху | `relative` |
 
 Если не указывать переменные вообще, тема выглядит так, как задумана: значения по умолчанию уже подставлены.
+
+### Палитра Material 3 Expressive
+
+По умолчанию включена тёмная схема M3 Expressive. Цветовые роли можно заменить своими — добавьте нужные переменные в тот же блок `html:root` после `@import`:
+
+```css
+html:root {
+  --md-sys-color-primary: #79d7c0;
+  --md-sys-color-on-primary: #00382e;
+  --md-sys-color-primary-container: #005143;
+  --md-sys-color-on-primary-container: #95f4dc;
+  --md-sys-color-secondary-container: #5f3c52;
+  --md-sys-color-on-secondary-container: #ffd8ed;
+  --md-sys-color-tertiary-container: #593b67;
+  --md-sys-color-on-tertiary-container: #f7d8ff;
+  --md-sys-color-surface: #161219;
+  --md-sys-color-surface-container-low: #1f1a21;
+  --md-sys-color-surface-container: #231e25;
+  --md-sys-color-surface-container-high: #2d2830;
+  --md-sys-color-surface-container-highest: #38333b;
+  --md-sys-color-on-surface: #eadfea;
+  --md-sys-color-on-surface-variant: #cfc2d3;
+  --md-sys-color-outline: #988d9d;
+  --md-sys-color-outline-variant: #4d4351;
+}
+```
+
+Остальные роли M3 (`--md-sys-color-*`), формы (`--md-sys-shape-corner-*`), движения (`--md-sys-motion-*`) и возвышения (`--md-sys-elevation-level*`) заданы там же в разделе 13 файла темы. Браузерная тема Zen и палитра Caelestia не передают свои токены в обычный CSS сайта, поэтому готовую системную палитру нужно вставить вручную, как в примере выше.
 
 Плотность меняет только вертикальные отступы. Сколько карточек в ряду и сколько избранного показывать в профиле — это настройки самого сайта, тема их не переопределяет. Закрепление меню по умолчанию выключено: включите его через `--ash-nav-position: sticky`.
 
