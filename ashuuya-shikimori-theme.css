@@ -20699,32 +20699,89 @@ tr.user_rate.selectable.editable:hover:after {
   box-shadow: 0 0 0 4px rgba(181, 199, 237, 0.28), var(--md-sys-elevation-level3) !important;
 }
 
-.profile-actions .mail,
-.profile-actions .talk,
-.profile-actions .fav-remove,
-.profile-actions .ban,
-.profile-actions .fav-add,
-.profile-actions .settings,
-.profile-actions .ignore-add,
-.profile-actions .ignore-remove {
-  background-color: var(--md-sys-color-surface-container-high) !important;
-  color: var(--md-sys-color-primary) !important;
-  border-radius: var(--md-sys-shape-corner-full) !important;
-  box-shadow: none !important;
-  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
-    color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard) !important;
+.p-profiles .profile-head .c-brief .avatar .profile-actions {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 8px !important;
 }
 
-.profile-actions .mail:hover,
-.profile-actions .talk:hover,
-.profile-actions .fav-remove:hover,
-.profile-actions .ban:hover,
-.profile-actions .fav-add:hover,
-.profile-actions .settings:hover,
-.profile-actions .ignore-add:hover,
-.profile-actions .ignore-remove:hover {
+.p-profiles .profile-head .profile-actions .mail,
+.p-profiles .profile-head .profile-actions .talk,
+.p-profiles .profile-head .profile-actions .fav-remove,
+.p-profiles .profile-head .profile-actions .ban,
+.p-profiles .profile-head .profile-actions .fav-add,
+.p-profiles .profile-head .profile-actions .settings,
+.p-profiles .profile-head .profile-actions .ignore-add,
+.p-profiles .profile-head .profile-actions .ignore-remove {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background-color: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+  border: 1px solid rgba(69, 72, 80, 0.55) !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+  line-height: 1 !important;
+  transition: background-color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+    color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+    transform var(--md-sys-motion-duration-short2) var(--md-sys-motion-easing-standard) !important;
+}
+
+.p-profiles .profile-head .profile-actions .mail::before,
+.p-profiles .profile-head .profile-actions .talk::before,
+.p-profiles .profile-head .profile-actions .fav-remove::before,
+.p-profiles .profile-head .profile-actions .ban::before,
+.p-profiles .profile-head .profile-actions .fav-add::before,
+.p-profiles .profile-head .profile-actions .settings::before,
+.p-profiles .profile-head .profile-actions .ignore-add::before,
+.p-profiles .profile-head .profile-actions .ignore-remove::before {
+  color: inherit !important;
+  font-size: 17px !important;
+  line-height: 1 !important;
+  display: inline-block !important;
+  transform: none !important;
+}
+
+.p-profiles .profile-head .profile-actions .mail:hover,
+.p-profiles .profile-head .profile-actions .talk:hover,
+.p-profiles .profile-head .profile-actions .fav-remove:hover,
+.p-profiles .profile-head .profile-actions .ban:hover,
+.p-profiles .profile-head .profile-actions .fav-add:hover,
+.p-profiles .profile-head .profile-actions .settings:hover,
+.p-profiles .profile-head .profile-actions .ignore-add:hover,
+.p-profiles .profile-head .profile-actions .ignore-remove:hover {
   background-color: var(--md-sys-color-primary-container) !important;
   color: var(--md-sys-color-on-primary-container) !important;
+  transform: translateY(-1px) !important;
+}
+
+.p-profiles .profile-head .profile-actions .mail:hover::before,
+.p-profiles .profile-head .profile-actions .talk:hover::before,
+.p-profiles .profile-head .profile-actions .fav-remove:hover::before,
+.p-profiles .profile-head .profile-actions .ban:hover::before,
+.p-profiles .profile-head .profile-actions .fav-add:hover::before,
+.p-profiles .profile-head .profile-actions .settings:hover::before,
+.p-profiles .profile-head .profile-actions .ignore-add:hover::before,
+.p-profiles .profile-head .profile-actions .ignore-remove:hover::before {
+  color: inherit !important;
+  transform: none !important;
+}
+
+.p-profiles .profile-head .profile-actions .mail:active,
+.p-profiles .profile-head .profile-actions .talk:active,
+.p-profiles .profile-head .profile-actions .fav-remove:active,
+.p-profiles .profile-head .profile-actions .ban:active,
+.p-profiles .profile-head .profile-actions .fav-add:active,
+.p-profiles .profile-head .profile-actions .settings:active,
+.p-profiles .profile-head .profile-actions .ignore-add:active,
+.p-profiles .profile-head .profile-actions .ignore-remove:active {
+  transform: scale(0.95) !important;
 }
 
 .b-stats_bar,
@@ -20746,95 +20803,58 @@ tr.user_rate.selectable.editable:hover:after {
 }
 
 /* Кластер статистики в шапке профиля — особая раскладка Citrus:
-   сохраняем размеры, позиции и форму фигур, меняем только цвета ролей M3. */
-.b-stats_bar.anime .stat_name[data-type="completed"],
-.b-stats_bar.manga .stat_name[data-type="completed"] {
-  background: var(--md-sys-color-primary) !important;
-  color: var(--md-sys-color-on-primary) !important;
-  border: 3px solid rgba(181, 199, 237, 0.28) !important;
-  border-radius: 50% !important;
+   сохраняем размеры, позиции и форму фигур; все плашки однотонные. */
+.b-stats_bar.anime .stat_name,
+.b-stats_bar.manga .stat_name {
+  background: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 3px solid rgba(69, 72, 80, 0.55) !important;
   box-shadow: 0 2px 6px 3px rgba(0, 0, 0, 0.2) !important;
 }
 
-.b-stats_bar.anime .stat_name[data-type="completed"] .size,
-.b-stats_bar.manga .stat_name[data-type="completed"] .size,
-.b-stats_bar.anime .stat_name[data-type="completed"]:before,
-.b-stats_bar.manga .stat_name[data-type="completed"]:before,
-.b-stats_bar.anime .stat_name[data-type="completed"]:after,
-.b-stats_bar.manga .stat_name[data-type="completed"]:after {
-  color: var(--md-sys-color-on-primary) !important;
+.b-stats_bar .stat_name:after,
+.b-stats_bar .stat_name:before,
+.b-stats_bar .stat_name .size {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.b-stats_bar.anime .stat_name[data-type="completed"],
+.b-stats_bar.manga .stat_name[data-type="completed"],
+.b-stats_bar.anime .stat_name[data-type="dropped"],
+.b-stats_bar.manga .stat_name[data-type="dropped"] {
+  border-radius: 50% !important;
 }
 
 .b-stats_bar.anime .stat_name[data-type="watching,rewatching"],
 .b-stats_bar.manga .stat_name[data-type="watching,rewatching"] {
-  background: var(--md-sys-color-secondary-container) !important;
-  color: var(--md-sys-color-on-secondary-container) !important;
-  border: 3px solid rgba(190, 198, 220, 0.25) !important;
   border-radius: 12px !important;
-  box-shadow: 0 2px 6px 3px rgba(0, 0, 0, 0.2) !important;
-}
-
-.b-stats_bar.anime .stat_name[data-type="watching,rewatching"] .size,
-.b-stats_bar.manga .stat_name[data-type="watching,rewatching"] .size,
-.b-stats_bar.anime .stat_name[data-type="watching,rewatching"]:before,
-.b-stats_bar.manga .stat_name[data-type="watching,rewatching"]:before,
-.b-stats_bar.anime .stat_name[data-type="watching,rewatching"]:after,
-.b-stats_bar.manga .stat_name[data-type="watching,rewatching"]:after {
-  color: var(--md-sys-color-on-secondary-container) !important;
 }
 
 .b-stats_bar.anime .stat_name[data-type="planned"],
-.b-stats_bar.manga .stat_name[data-type="planned"] {
-  background: var(--md-sys-color-tertiary-container) !important;
-  color: var(--md-sys-color-on-tertiary-container) !important;
-  border: 3px solid rgba(236, 220, 255, 0.25) !important;
-  border-radius: 17px !important;
-  box-shadow: 0 2px 6px 3px rgba(0, 0, 0, 0.2) !important;
-}
-
-.b-stats_bar.anime .stat_name[data-type="planned"] .size,
-.b-stats_bar.manga .stat_name[data-type="planned"] .size,
-.b-stats_bar.anime .stat_name[data-type="planned"]:before,
-.b-stats_bar.manga .stat_name[data-type="planned"]:before,
-.b-stats_bar.anime .stat_name[data-type="planned"]:after,
-.b-stats_bar.manga .stat_name[data-type="planned"]:after {
-  color: var(--md-sys-color-on-tertiary-container) !important;
-}
-
+.b-stats_bar.manga .stat_name[data-type="planned"],
 .b-stats_bar.anime .stat_name[data-type="on_hold"],
 .b-stats_bar.manga .stat_name[data-type="on_hold"] {
-  background: var(--md-sys-color-surface-container-highest) !important;
-  color: var(--md-sys-color-on-surface) !important;
-  border: 3px solid rgba(168, 171, 181, 0.25) !important;
   border-radius: 17px !important;
-  box-shadow: 0 2px 6px 3px rgba(0, 0, 0, 0.2) !important;
 }
 
-.b-stats_bar.anime .stat_name[data-type="on_hold"] .size,
-.b-stats_bar.manga .stat_name[data-type="on_hold"] .size,
-.b-stats_bar.anime .stat_name[data-type="on_hold"]:before,
-.b-stats_bar.manga .stat_name[data-type="on_hold"]:before,
-.b-stats_bar.anime .stat_name[data-type="on_hold"]:after,
-.b-stats_bar.manga .stat_name[data-type="on_hold"]:after {
+.b-stats_bar.anime .title:before,
+.b-stats_bar.manga .title:before,
+.b-stats_bar.anime .compatibility a:before,
+.b-stats_bar.manga .compatibility a:before,
+.b-stats_bar.anime .compatibility .text.zero:before,
+.b-stats_bar.anime .compatibility .text.weak:before,
+.b-stats_bar.anime .compatibility .text.high:before,
+.b-stats_bar.anime .compatibility .text.moderate:before,
+.b-stats_bar.anime .compatibility .text.full:before,
+.b-stats_bar.manga .compatibility .text.zero:before,
+.b-stats_bar.manga .compatibility .text.weak:before,
+.b-stats_bar.manga .compatibility .text.high:before,
+.b-stats_bar.manga .compatibility .text.moderate:before,
+.b-stats_bar.manga .compatibility .text.full:before {
+  background: var(--md-sys-color-surface-container-high) !important;
+  border-color: rgba(69, 72, 80, 0.55) !important;
   color: var(--md-sys-color-on-surface) !important;
-}
-
-.b-stats_bar.anime .stat_name[data-type="dropped"],
-.b-stats_bar.manga .stat_name[data-type="dropped"] {
-  background: var(--md-sys-color-error-container) !important;
-  color: var(--md-sys-color-on-error-container) !important;
-  border: 3px solid rgba(250, 116, 111, 0.3) !important;
-  border-radius: 50% !important;
   box-shadow: 0 2px 6px 3px rgba(0, 0, 0, 0.2) !important;
-}
-
-.b-stats_bar.anime .stat_name[data-type="dropped"] .size,
-.b-stats_bar.manga .stat_name[data-type="dropped"] .size,
-.b-stats_bar.anime .stat_name[data-type="dropped"]:before,
-.b-stats_bar.manga .stat_name[data-type="dropped"]:before,
-.b-stats_bar.anime .stat_name[data-type="dropped"]:after,
-.b-stats_bar.manga .stat_name[data-type="dropped"]:after {
-  color: var(--md-sys-color-on-error-container) !important;
 }
 
 .b-stats_bar .bar {
